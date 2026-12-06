@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rmengineers.vercel.app/sitemap.xml
+Sitemap: https://www.rmengineers.org/sitemap.xml

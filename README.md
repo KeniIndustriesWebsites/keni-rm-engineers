@@ -1,6 +1,6 @@
 # RM Engineers — Website
 
-Static marketing website for **RM Engineers** (Moga, Punjab) — manufacturer of precision **Shafts**, **Automobile Components**, **Hydraulic Components** and **Pneumatic Components**.
+Static marketing website for **RM Engineers** (Pehowa, Haryana) — manufacturer of precision **Shafts**, **Automobile Components**, **Hydraulic Components** and **Pneumatic Components**.
 
 Plain HTML / CSS / JS — no build step, no framework, no backend. Deployable as-is to any static host (Vercel, GitHub Pages, Netlify, S3, etc).
 
@@ -62,6 +62,6 @@ This repo needs no build command or output directory — Vercel auto-detects a s
 
 ## Contact (as shown on the site)
 
-- Shop No. 29, RM Engineers, Kania Khas, Dharamkot, Moga, Punjab, 142042
-- +91 62830 06445 · +91 98789 67405
-- GSTIN `03JDJPS7695A1Z4` · IEC `JDJPS7695A` · MSME `UDYAM-PB-20-0141966`
+- Kalsa (1), Pehowa, Kurukshetra, Haryana, 136128
+- +91-9306606135
+- GSTIN `06JVOPK8945L1Z1` · MSME `UDYAM-HR-11-0077092`
